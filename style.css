@@ -1,0 +1,240 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap");
+
+:root {
+  --verde: #123b2d;
+  --verde-claro: #1d5942;
+  --verde-fondo: #0b291f;
+  --verde-brillo: #285d45;
+
+  --crema: #fff9ed;
+  --crema-oscuro: #f5ead5;
+
+  --dorado: #c69c54;
+  --dorado-oscuro: #a9823e;
+  --dorado-borde: #d6bd8c;
+
+  --rojo: #a83b3b;
+
+  --texto: #425348;
+  --texto-carta: #514333;
+
+  --blanco: #ffffff;
+  --sombra: rgba(0, 0, 0, 0.3);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: var(--verde);
+}
+
+.contenedor {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at top, var(--verde-brillo) 0%, transparent 55%),
+    linear-gradient(135deg, var(--verde-fondo), var(--verde));
+}
+
+#nieve {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.tarjeta,
+.carta {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  background: var(--crema);
+  box-shadow: 0 20px 60px var(--sombra);
+  animation: aparecer 1s ease;
+}
+
+.tarjeta {
+  max-width: 500px;
+  padding: 55px 40px;
+  border: 2px solid var(--dorado);
+  border-radius: 24px;
+}
+
+.carta {
+  max-width: 650px;
+  padding: 45px 55px;
+  color: var(--texto-carta);
+  border: 1px solid var(--dorado-borde);
+  border-radius: 5px;
+}
+
+h1,
+h2 {
+  font-family: "Playfair Display", serif;
+}
+
+h1 {
+  font-size: clamp(32px, 7vw, 45px);
+  font-weight: 700;
+  color: var(--verde);
+  margin-bottom: 5px;
+}
+
+h2 {
+  font-size: 25px;
+  color: var(--rojo);
+  font-weight: 600;
+}
+
+.decoracion {
+  color: var(--dorado);
+  font-size: 25px;
+  letter-spacing: 10px;
+  margin-bottom: 25px;
+}
+
+.etiqueta {
+  display: inline-block;
+  color: var(--verde-claro);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.separador {
+  width: 65px;
+  height: 2px;
+  background: var(--dorado);
+  margin: 25px auto;
+}
+
+.mensaje {
+  color: var(--texto);
+  font-size: 15px;
+  line-height: 2;
+  font-weight: 300;
+  margin-bottom: 30px;
+}
+
+.despedida {
+  color: var(--texto);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.despedida span {
+  color: var(--rojo);
+  font-family: "Playfair Display", serif;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.btn-siguiente {
+  background-color: var(--dorado);
+  color: var(--blanco);
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-siguiente:hover {
+  background-color: var(--dorado-oscuro);
+  color: var(--blanco);
+  transform: translateY(-2px);
+}
+
+.carta-header {
+  text-align: center;
+  color: var(--dorado-oscuro);
+  margin-bottom: 35px;
+}
+
+.carta-header h1 {
+  font-size: 30px;
+  color: var(--verde);
+  margin: 15px 0;
+}
+
+.carta-header span {
+  font-size: 20px;
+}
+
+.carta-contenido {
+  font-family: "Playfair Display", serif;
+  font-size: 17px;
+  line-height: 2;
+  text-align: justify;
+}
+
+.saludo {
+  color: var(--rojo);
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.firma {
+  margin-top: 35px;
+  text-align: right;
+  color: var(--rojo);
+  font-style: italic;
+}
+
+.carta-footer {
+  margin-top: 35px;
+  padding-top: 15px;
+  border-top: 1px solid var(--crema-oscuro);
+  text-align: center;
+  color: var(--dorado-oscuro);
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 576px) {
+  .carta {
+    padding: 30px 22px;
+  }
+
+  .carta-header h1 {
+    font-size: 25px;
+  }
+
+  .carta-contenido {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .tarjeta {
+    padding: 40px 25px;
+  }
+
+  .mensaje {
+    font-size: 14px;
+  }
+}
