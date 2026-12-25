@@ -203,6 +203,41 @@ h2 {
   text-transform: uppercase;
 }
 
+.titulo-minijuego {
+  color: var(--crema);
+  font-size: 30px;
+}
+
+.modal-minijuego {
+  background-color: var(--crema);
+  border: 2px solid var(--dorado);
+  border-radius: 20px;
+  box-shadow: 0 20px 60px var(--sombra);
+}
+
+#contador {
+  color: var(--dorado);
+  min-width: 130px;
+}
+
+#linea-lluvia {
+  height: 2px;
+  box-shadow: 0 2px 10px var(--sombra);
+}
+
+#barra {
+  width: 130px;
+  height: 14px;
+  background-color: var(--dorado);
+  box-shadow: 0 4px 15px var(--sombra);
+  z-index: 1050;
+}
+
+#btnReintentar {
+  border: 1px solid var(--dorado);
+  color: var(--texto-carta);
+}
+
 @keyframes aparecer {
   from {
     opacity: 0;
