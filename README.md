@@ -7,6 +7,7 @@ Proyecto web interactivo construido con HTML, CSS, JavaScript y Bootstrap, ejecu
 ## Requisitos previos
 
 - **Python 3.13** (o superior) instalado en tu computadora.
+- **Git** instalado.
 - Un navegador web moderno (Google Chrome, Microsoft Edge, Firefox, etc.).
 
 ---
@@ -47,8 +48,19 @@ Si ya tenías Python instalado pero al abrir `ABRIR_CARTA.bat` la ventana se cie
 
 ---
 
-## Paso 3: Abrir la carta
+## Paso 3: Clonar y abrir la carta
 
-1. Descarga o extrae todos los archivos del proyecto en una misma carpeta.
-2. Haz doble clic sobre el archivo **`ABRIR_CARTA.bat`**.
+1. **Clona el repositorio** desde tu terminal:
+   ```cmd
+   git clone https://github.com/mewi08/navidad.git
+   ```
+
+2. **Inicia el servidor** eligiendo cualquiera de estas dos formas:
+   - **Opción A (Archivo automático):** Entra a la carpeta `navidad` y haz doble clic sobre **`ABRIR_CARTA.bat`**.
+   - **Opción B (Por comandos):** Ejecuta en la terminal:
+     ```cmd
+     cd navidad
+     python server.py
+     ```
+
 3. Se abrirá una ventana negra de consola con el mensaje `Carta abierta en http://localhost:PUERTO` y **tu navegador abrirá la carta automáticamente**.
